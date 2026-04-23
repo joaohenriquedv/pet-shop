@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fffaf5;
+  color: #333;
+}
+
+.app {
+  width: 100%;
+}
+
+.header {
+  background: #ff914d;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+.header nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: bold;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 50px 40px;
+  background: #ffe8d9;
+  flex-wrap: wrap;
+}
+
+.hero div {
+  max-width: 500px;
+}
+
+.hero h2 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.hero button {
+  background: #ff914d;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.hero img {
+  width: 350px;
+  border-radius: 20px;
+  margin-top: 20px;
+}
+
+.servicos {
+  padding: 50px 40px;
+  text-align: center;
+}
+
+.servicos h2 {
+  margin-bottom: 30px;
+  font-size: 30px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  width: 250px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  color: #ff914d;
+}
+
+.contato {
+  padding: 50px 40px;
+  background: #fff0e6;
+  text-align: center;
+}
+
+.contato h2 {
+  margin-bottom: 20px;
+  font-size: 30px;
+}
+
+.form {
+  max-width: 500px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form input,
+.form textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+}
+
+.form textarea {
+  height: 120px;
+  resize: none;
+}
+
+.form button {
+  background: #ff914d;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.footer {
+  background: #ff914d;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
